@@ -1,3 +1,5 @@
+## 스터디 개요
+
 - [Udemy - "AWS Certified Solutions Architect Associate시험합격! 2025"](https://www.udemy.com/share/105HsY3@-Eq7TFAKPwVm6-0KDC3GH-fAUz9t_GWqpwEyejvo7Ch_s3vfFxIiQb3XQJg1ErMXOA==/)를 완강을 목표로 합니다.
 - 스터디는 다수의 인원이 참여시 조별로 진행 될 예정입니다.
 - 스터디 당일에 발표자를 선정하고, 함께 토론하고 학습 내용을 공유 합니다.
