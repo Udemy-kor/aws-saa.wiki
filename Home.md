@@ -7,7 +7,7 @@
 - 본격적인 시작에 앞서 단톡방 초대와 2/5 ~ 2/9에는 스터디 조가 편성됩니다.
 - 자세한 내용은 아래의 위키를 참고 해주세요.
 
-## 워키 목차
+## wiki 목차
 
 - [스터디 규칙](https://github.com/Udemy-kor/aws-saa/wiki/01-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B7%9C%EC%B9%99)
 - [학습 목차](https://github.com/Udemy-kor/aws-saa/wiki/02-%ED%95%99%EC%8A%B5-%EB%AA%A9%EC%B0%A8)
